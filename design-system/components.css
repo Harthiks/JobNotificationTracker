@@ -1,0 +1,122 @@
+/**
+ * KodNest Premium Build System — Components
+ * Same hover effect and border radius everywhere. No drop shadows on cards.
+ */
+
+@import './tokens.css';
+
+/* ——— Buttons ——— */
+.kn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--kn-space-xs);
+  padding: var(--kn-space-xs) var(--kn-space-md);
+  font-family: var(--kn-font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  border-radius: var(--kn-radius);
+  border: var(--kn-border-width) solid transparent;
+  cursor: pointer;
+  transition: background-color var(--kn-transition), border-color var(--kn-transition), color var(--kn-transition);
+}
+
+.kn-btn:focus-visible {
+  outline: 2px solid var(--kn-accent);
+  outline-offset: 2px;
+}
+
+/* Primary: solid deep red */
+.kn-btn--primary {
+  background-color: var(--kn-accent);
+  color: white;
+}
+
+.kn-btn--primary:hover {
+  background-color: #6D0000;
+}
+
+/* Secondary: outlined */
+.kn-btn--secondary {
+  background-color: transparent;
+  color: var(--kn-text);
+  border-color: var(--kn-border);
+}
+
+.kn-btn--secondary:hover {
+  border-color: var(--kn-text);
+}
+
+/* ——— Inputs ——— */
+.kn-input,
+.kn-textarea {
+  width: 100%;
+  padding: var(--kn-space-xs) var(--kn-space-sm);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  line-height: 1.5;
+  color: var(--kn-text);
+  background-color: white;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  transition: border-color var(--kn-transition), box-shadow var(--kn-transition);
+}
+
+.kn-input:focus,
+.kn-textarea:focus {
+  outline: none;
+  border-color: var(--kn-border-focus);
+  box-shadow: 0 0 0 1px var(--kn-border-focus);
+}
+
+.kn-input::placeholder,
+.kn-textarea::placeholder {
+  color: var(--kn-text-muted);
+}
+
+.kn-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ——— Cards ——— */
+.kn-card {
+  background-color: white;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  padding: var(--kn-space-md);
+  /* No drop shadows, subtle border only */
+}
+
+/* ——— Status Badge ——— */
+.kn-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--kn-space-xs) var(--kn-space-sm);
+  font-size: var(--kn-small-size);
+  font-weight: 500;
+  border-radius: var(--kn-radius);
+  background-color: transparent;
+  border: var(--kn-border-width) solid var(--kn-border);
+}
+
+.kn-badge--shipped {
+  border-color: var(--kn-success);
+  color: var(--kn-success);
+}
+
+.kn-badge--in-progress {
+  border-color: var(--kn-warning);
+  color: var(--kn-warning);
+}
+
+.kn-badge--not-started {
+  color: var(--kn-text-muted);
+}
+
+/* ——— Progress Indicator ——— */
+.kn-progress {
+  font-size: var(--kn-small-size);
+  color: var(--kn-text-muted);
+}

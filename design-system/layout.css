@@ -1,0 +1,158 @@
+/**
+ * KodNest Premium Build System — Global Layout
+ * [Top Bar] → [Context Header] → [Primary Workspace + Secondary Panel] → [Proof Footer]
+ */
+
+@import './tokens.css';
+
+/* ——— Page Shell ——— */
+.kn-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ——— Top Bar ——— */
+.kn-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--kn-space-sm) var(--kn-space-lg);
+  border-bottom: var(--kn-border-width) solid var(--kn-border);
+  background-color: var(--kn-bg);
+}
+
+.kn-topbar__left {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.kn-topbar__center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.kn-topbar__right {
+  /* Status badge placement */
+}
+
+/* ——— Context Header ——— */
+.kn-context-header {
+  padding: var(--kn-space-lg) var(--kn-space-lg) var(--kn-space-md);
+}
+
+.kn-context-header__title {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-h1-size);
+  font-weight: 600;
+  margin-bottom: var(--kn-space-xs);
+}
+
+.kn-context-header__subtext {
+  font-size: var(--kn-body-size);
+  color: var(--kn-text-muted);
+  max-width: var(--kn-body-max-width);
+}
+
+/* ——— Main Content Area ——— */
+.kn-main {
+  flex: 1;
+  display: flex;
+  padding: 0 var(--kn-space-lg) var(--kn-space-lg);
+  gap: var(--kn-space-lg);
+}
+
+/* Primary Workspace: 70% ——— */
+.kn-workspace {
+  flex: 0 0 70%;
+  min-width: 0;
+}
+
+/* Secondary Panel: 30% ——— */
+.kn-panel {
+  flex: 0 0 30%;
+  min-width: 280px;
+}
+
+.kn-panel__section {
+  margin-bottom: var(--kn-space-md);
+}
+
+.kn-panel__title {
+  font-size: var(--kn-small-size);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--kn-text-muted);
+  margin-bottom: var(--kn-space-xs);
+}
+
+.kn-panel__explanation {
+  font-size: var(--kn-small-size);
+  line-height: 1.6;
+  color: var(--kn-text);
+  margin-bottom: var(--kn-space-sm);
+}
+
+/* Copyable Prompt Box ——— */
+.kn-prompt-box {
+  background-color: white;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  padding: var(--kn-space-sm);
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--kn-text);
+  position: relative;
+}
+
+.kn-prompt-box__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--kn-space-xs);
+  margin-top: var(--kn-space-sm);
+}
+
+/* ——— Proof Footer ——— */
+.kn-proof-footer {
+  padding: var(--kn-space-md) var(--kn-space-lg);
+  border-top: var(--kn-border-width) solid var(--kn-border);
+  background-color: white;
+}
+
+.kn-proof-footer__checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--kn-space-md);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.kn-proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--kn-space-xs);
+  font-size: var(--kn-small-size);
+}
+
+.kn-proof-footer__checkbox {
+  width: 18px;
+  height: 18px;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  background: white;
+  cursor: pointer;
+  transition: border-color var(--kn-transition), background-color var(--kn-transition);
+}
+
+.kn-proof-footer__checkbox:hover {
+  border-color: var(--kn-text);
+}
+
+.kn-proof-footer__checkbox:checked {
+  background-color: var(--kn-accent);
+  border-color: var(--kn-accent);
+}

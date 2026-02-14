@@ -1,0 +1,59 @@
+/**
+ * KodNest Premium Build System — Base Styles
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
+
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--kn-bg);
+  color: var(--kn-text);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-body-line);
+}
+
+/* ——— Typography ——— */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--kn-font-serif);
+  font-weight: 600;
+  margin: 0 0 var(--kn-space-sm);
+  letter-spacing: var(--kn-h1-spacing, 0.02em);
+}
+
+h1 { font-size: var(--kn-h1-size); line-height: var(--kn-h1-line); }
+h2 { font-size: var(--kn-h2-size); line-height: var(--kn-h2-line); }
+h3 { font-size: var(--kn-h3-size); line-height: var(--kn-h3-line); }
+
+p {
+  margin: 0 0 var(--kn-space-sm);
+  max-width: var(--kn-body-max-width);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.text-muted {
+  color: var(--kn-text-muted);
+}
+
+.text-small {
+  font-size: var(--kn-small-size);
+  line-height: var(--kn-small-line);
+}
